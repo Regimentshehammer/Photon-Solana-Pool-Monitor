@@ -30,4 +30,4 @@
 Ready to start monitoring the Solana ecosystem with confidence? 
 
 Get the latest version for your operating system by visiting the [Releases](../../releases) page. Follow the installation instructions provided in the release notes to activate your software using the trial key above.
-                  
+                   
